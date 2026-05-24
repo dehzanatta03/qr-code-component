@@ -6,10 +6,54 @@
 }
 
 :root {
-    --background-color: hsl(212, 45%, 89%)
-    --card-color: hsl(0, 0%, 100%)
-    --title-font-color: hsl(218, 44%, 22%)
-    --text-font-color: hsl(216, 15%, 48%)
-    --font: 
+    --background-color: hsl(212, 45%, 89%);
+    --card-color: hsl(0, 0%, 100%);
+    --title-font-color: hsl(218, 44%, 22%);
+    --text-font-color: hsl(216, 15%, 48%);
+}
+
+body{
+    background-color: var(--background-color);
+    font-family: "Outfit", sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-container{
+    background-color: var(--card-color);
+    width: 320px;
+    height: 499px;
+    display: flex;
+    flex-direction: column;
+    padding: 16px 16px 40px 16px;   
+    gap: 24px;
+    border-radius: 24px;
+}
+
+.card-img{
+    border-radius: 10px;
+    display: block;
+}
+
+.card-title{
+    color: var(--title-font-color);
+    font-size: 22px;
+    line-height: 120%;
+    text-align: center;
+    margin: 0;
+    padding: 0 16px;
+}
+
+.card-text{
+    margin: 0;
+    color: var(--text-font-color);
+    font-size: 15px;
+    line-height: 140%;
+    text-align: center;
+    padding: 0 24px;
 
 }
+
